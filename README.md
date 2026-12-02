@@ -1,10 +1,14 @@
 <h1 align="center">Olá, eu sou Breno Silveira 👋</h1>
 
 <p align="center">
-  Estudante de Ciência da Computação • Desenvolvedor Full Stack em formação
+  Desenvolvedor Full Stack · Bacharel em Ciência da Computação · Pós-graduando em Desenvolvimento Full Stack pela PUC-Rio
 </p>
 
 <p align="center">
+  <a href="SEU-LINK-DO-PORTFOLIO">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" />
+  </a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/breno-silveira-leal/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -18,52 +22,71 @@
 
 ## 👨🏻‍💻 Sobre mim
 
-Sou **Breno Silveira Leal**, estudante de **Ciência da Computação pela UNIFESO**, em fase final de graduação.
+Sou **Breno Silveira Leal**, bacharel em **Ciência da Computação pela UNIFESO** e pós-graduando em **Desenvolvimento Full Stack pela PUC-Rio**.
 
-Estou fortalecendo minha base em desenvolvimento web, software e inteligência artificial por meio de estudos consistentes e projetos reais. Também tenho experiência com ensino de tecnologia, dando aulas de programação, robótica e informática.
+Desenvolvo sites, sistemas web e aplicações com inteligência artificial, acompanhando o processo desde a ideia e o design até a implementação e publicação. Gosto de criar soluções úteis, com interfaces responsivas, boa experiência de uso e atenção à performance.
 
-- 📍 Teresópolis, RJ - Brasil
-- 🎓 Ciência da Computação - UNIFESO
-- 🚀 Desenvolvedor Full Stack em formação
-- 📫 Contato: **brenosilveiraleal@gmail.com**
+Também tenho experiência com ensino de tecnologia, incluindo aulas de programação, robótica e informática.
+
+- 📍 Teresópolis, RJ — Brasil
+- 🎓 Ciência da Computação — UNIFESO
+- 📚 Pós-graduação em Desenvolvimento Full Stack — PUC-Rio
+- 💻 Desenvolvimento Full Stack
+- 📫 [Entre em contato por e-mail](mailto:brenosilveiraleal@gmail.com)
+
+---
+
+## 🧩 O que eu construo
+
+- Sites institucionais, landing pages e páginas de vendas
+- Sistemas e plataformas web com funcionalidades sob medida
+- Interfaces responsivas e interativas para celulares e computadores
+- Aplicações com inteligência artificial e visão computacional
+- Integrações com APIs e automações para conectar serviços e simplificar tarefas
 
 ---
 
 ## 🛠️ Tecnologias e ferramentas
 
-<p align="center">
+### Desenvolvimento
+
+<p>
   <img alt="JavaScript" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-  &nbsp;&nbsp;
+  &nbsp;
   <img alt="Python" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
-  &nbsp;&nbsp;
+  &nbsp;
   <img alt="React" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
-  &nbsp;&nbsp;
+  &nbsp;
   <img alt="Next.js" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" />
-  &nbsp;&nbsp;
+  &nbsp;
   <img alt="HTML5" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
-  &nbsp;&nbsp;
+  &nbsp;
   <img alt="CSS3" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
 </p>
 
-<p align="center">
+### Backend, banco de dados e publicação
+
+<p>
   <img alt="Node.js" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
-  &nbsp;&nbsp;
+  &nbsp;
   <img alt="PostgreSQL" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
-  &nbsp;&nbsp;
+  &nbsp;
   <img alt="Prisma" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" />
-  &nbsp;&nbsp;
+  &nbsp;
   <img alt="Supabase" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" />
-  &nbsp;&nbsp;
+  &nbsp;
   <img alt="Vercel" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" />
 </p>
 
-<p align="center">
+### Ferramentas
+
+<p>
   <img alt="Git" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-  &nbsp;&nbsp;
+  &nbsp;
   <img alt="GitHub" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
-  &nbsp;&nbsp;
+  &nbsp;
   <img alt="VS Code" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" />
-  &nbsp;&nbsp;
+  &nbsp;
   <img alt="Figma" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" />
 </p>
 
@@ -71,9 +94,10 @@ Estou fortalecendo minha base em desenvolvimento web, software e inteligência a
 
 ## 🎯 Áreas de interesse
 
-- Desenvolvimento Web e Full Stack
-- Desenvolvimento de Software
-- Inteligência Artificial e automação
+- Desenvolvimento Full Stack e aplicações web
+- Engenharia e desenvolvimento de software
+- Inteligência artificial e visão computacional
+- Integrações com APIs e automação
 - UI/UX e produtos digitais
 - Educação tecnológica e robótica
 
@@ -95,6 +119,7 @@ Estou fortalecendo minha base em desenvolvimento web, software e inteligência a
     src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=BrenoSilveiraLeal&theme=github_dark"
     alt="Estatísticas do GitHub"
   />
+  &nbsp;
   <img
     height="180"
     src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=BrenoSilveiraLeal&theme=github_dark"
@@ -104,17 +129,17 @@ Estou fortalecendo minha base em desenvolvimento web, software e inteligência a
 
 ---
 
-## 🐍 Contribution Snake
+## 🐍 Minhas contribuições
 
 <div align="center">
   <img
     src="https://raw.githubusercontent.com/BrenoSilveiraLeal/BrenoSilveiraLeal/output/github-snake-dark.svg"
-    alt="Contribution Snake"
+    alt="Animação das contribuições do GitHub"
   />
 </div>
 
 ---
 
 <p align="center">
-  <i>Construindo projetos, aprendendo de verdade e evoluindo um commit por vez.</i>
+  <i>Construindo projetos, aprendendo continuamente e evoluindo um commit por vez.</i>
 </p>
