@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="SEU-LINK-DO-PORTFOLIO">
+  <a href="https://brenosilveira.vercel.app/">
     <img src="https://img.shields.io/badge/Portf%C3%B3lio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" />
   </a>
   &nbsp;
@@ -20,43 +20,33 @@
 
 ---
 
-<h2 align="center">👨🏻‍💻 Sobre mim</h2>
+## 👨🏻‍💻 Sobre mim
 
-<p align="center">
-  Sou <strong>Breno Silveira Leal</strong>, bacharel em <strong>Ciência da Computação pela UNIFESO</strong> e pós-graduando em <strong>Desenvolvimento Full Stack pela PUC-Rio</strong>.
-</p>
+Sou **Breno Silveira Leal**, bacharel em **Ciência da Computação pela UNIFESO** e pós-graduando em **Desenvolvimento Full Stack pela PUC-Rio**.
 
-<p align="center">
-  Desenvolvo sites, sistemas web e aplicações com inteligência artificial, acompanhando o processo desde a ideia e o design até a implementação e publicação. Gosto de criar soluções úteis, com interfaces responsivas, boa experiência de uso e atenção à performance.
-</p>
+Desenvolvo sites, sistemas web e aplicações com inteligência artificial, acompanhando o processo desde a ideia e o design até a implementação e publicação. Gosto de criar soluções úteis, com interfaces responsivas, boa experiência de uso e atenção à performance.
 
-<p align="center">
-  Também tenho experiência com ensino de tecnologia, incluindo aulas de programação, robótica e informática.
-</p>
+Também tenho experiência com ensino de tecnologia, incluindo aulas de programação, robótica e informática.
 
-<p align="center">
-  📍 Teresópolis, RJ — Brasil<br>
-  🎓 Ciência da Computação — UNIFESO<br>
-  📚 Pós-graduação em Desenvolvimento Full Stack — PUC-Rio<br>
-  💻 Desenvolvimento Full Stack<br>
-  📫 <a href="mailto:brenosilveiraleal@gmail.com">Entre em contato por e-mail</a>
-</p>
+- 📍 Teresópolis, RJ — Brasil
+- 🎓 Ciência da Computação — UNIFESO
+- 📚 Pós-graduação em Desenvolvimento Full Stack — PUC-Rio
+- 💻 Desenvolvimento Full Stack
+- 📫 [Entre em contato por e-mail](mailto:brenosilveiraleal@gmail.com)
 
 ---
 
-<h2 align="center">🧩 O que eu construo</h2>
+## 🧩 O que eu construo
 
-<p align="center">
-  Sites institucionais, landing pages e páginas de vendas<br>
-  Sistemas e plataformas web com funcionalidades sob medida<br>
-  Interfaces responsivas e interativas para celulares e computadores<br>
-  Aplicações com inteligência artificial e visão computacional<br>
-  Integrações com APIs e automações para conectar serviços e simplificar tarefas
-</p>
+- Sites institucionais, landing pages e páginas de vendas
+- Sistemas e plataformas web com funcionalidades sob medida
+- Interfaces responsivas e interativas para celulares e computadores
+- Aplicações com inteligência artificial e visão computacional
+- Integrações com APIs e automações para conectar serviços e simplificar tarefas
 
 ---
 
-<h2 align="center">🛠️ Tecnologias e ferramentas</h2>
+## 🛠️ Tecnologias e ferramentas
 
 <h3 align="center">Desenvolvimento</h3>
 
@@ -102,20 +92,18 @@
 
 ---
 
-<h2 align="center">🎯 Áreas de interesse</h2>
+## 🎯 Áreas de interesse
 
-<p align="center">
-  Desenvolvimento Full Stack e aplicações web<br>
-  Engenharia e desenvolvimento de software<br>
-  Inteligência artificial e visão computacional<br>
-  Integrações com APIs e automação<br>
-  UI/UX e produtos digitais<br>
-  Educação tecnológica e robótica
-</p>
+- Desenvolvimento Full Stack e aplicações web
+- Engenharia e desenvolvimento de software
+- Inteligência artificial e visão computacional
+- Integrações com APIs e automação
+- UI/UX e produtos digitais
+- Educação tecnológica e robótica
 
 ---
 
-<h2 align="center">📊 Estatísticas do GitHub</h2>
+## 📊 Estatísticas do GitHub
 
 <p align="center">
   <img
@@ -141,7 +129,7 @@
 
 ---
 
-<h2 align="center">🐍 Minhas contribuições</h2>
+## 🐍 Minhas contribuições
 
 <div align="center">
   <img
