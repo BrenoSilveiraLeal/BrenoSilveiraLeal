@@ -20,35 +20,45 @@
 
 ---
 
-## 👨🏻‍💻 Sobre mim
+<h2 align="center">👨🏻‍💻 Sobre mim</h2>
 
-Sou **Breno Silveira Leal**, bacharel em **Ciência da Computação pela UNIFESO** e pós-graduando em **Desenvolvimento Full Stack pela PUC-Rio**.
+<p align="center">
+  Sou <strong>Breno Silveira Leal</strong>, bacharel em <strong>Ciência da Computação pela UNIFESO</strong> e pós-graduando em <strong>Desenvolvimento Full Stack pela PUC-Rio</strong>.
+</p>
 
-Desenvolvo sites, sistemas web e aplicações com inteligência artificial, acompanhando o processo desde a ideia e o design até a implementação e publicação. Gosto de criar soluções úteis, com interfaces responsivas, boa experiência de uso e atenção à performance.
+<p align="center">
+  Desenvolvo sites, sistemas web e aplicações com inteligência artificial, acompanhando o processo desde a ideia e o design até a implementação e publicação. Gosto de criar soluções úteis, com interfaces responsivas, boa experiência de uso e atenção à performance.
+</p>
 
-Também tenho experiência com ensino de tecnologia, incluindo aulas de programação, robótica e informática.
+<p align="center">
+  Também tenho experiência com ensino de tecnologia, incluindo aulas de programação, robótica e informática.
+</p>
 
-- 📍 Teresópolis, RJ — Brasil
-- 🎓 Ciência da Computação — UNIFESO
-- 📚 Pós-graduação em Desenvolvimento Full Stack — PUC-Rio
-- 💻 Desenvolvimento Full Stack
-- 📫 [Entre em contato por e-mail](mailto:brenosilveiraleal@gmail.com)
-
----
-
-## 🧩 O que eu construo
-
-- Sites institucionais, landing pages e páginas de vendas
-- Sistemas e plataformas web com funcionalidades sob medida
-- Interfaces responsivas e interativas para celulares e computadores
-- Aplicações com inteligência artificial e visão computacional
-- Integrações com APIs e automações para conectar serviços e simplificar tarefas
+<p align="center">
+  📍 Teresópolis, RJ — Brasil<br>
+  🎓 Ciência da Computação — UNIFESO<br>
+  📚 Pós-graduação em Desenvolvimento Full Stack — PUC-Rio<br>
+  💻 Desenvolvimento Full Stack<br>
+  📫 <a href="mailto:brenosilveiraleal@gmail.com">Entre em contato por e-mail</a>
+</p>
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+<h2 align="center">🧩 O que eu construo</h2>
 
-### Desenvolvimento
+<p align="center">
+  Sites institucionais, landing pages e páginas de vendas<br>
+  Sistemas e plataformas web com funcionalidades sob medida<br>
+  Interfaces responsivas e interativas para celulares e computadores<br>
+  Aplicações com inteligência artificial e visão computacional<br>
+  Integrações com APIs e automações para conectar serviços e simplificar tarefas
+</p>
+
+---
+
+<h2 align="center">🛠️ Tecnologias e ferramentas</h2>
+
+<h3 align="center">Desenvolvimento</h3>
 
 <p align="center">
   <img alt="JavaScript" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
@@ -64,7 +74,7 @@ Também tenho experiência com ensino de tecnologia, incluindo aulas de programa
   <img alt="CSS3" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
 </p>
 
-### Backend, banco de dados e publicação
+<h3 align="center">Backend, banco de dados e publicação</h3>
 
 <p align="center">
   <img alt="Node.js" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
@@ -78,7 +88,7 @@ Também tenho experiência com ensino de tecnologia, incluindo aulas de programa
   <img alt="Vercel" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" />
 </p>
 
-### Ferramentas
+<h3 align="center">Ferramentas</h3>
 
 <p align="center">
   <img alt="Git" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
@@ -92,18 +102,20 @@ Também tenho experiência com ensino de tecnologia, incluindo aulas de programa
 
 ---
 
-## 🎯 Áreas de interesse
+<h2 align="center">🎯 Áreas de interesse</h2>
 
-- Desenvolvimento Full Stack e aplicações web
-- Engenharia e desenvolvimento de software
-- Inteligência artificial e visão computacional
-- Integrações com APIs e automação
-- UI/UX e produtos digitais
-- Educação tecnológica e robótica
+<p align="center">
+  Desenvolvimento Full Stack e aplicações web<br>
+  Engenharia e desenvolvimento de software<br>
+  Inteligência artificial e visão computacional<br>
+  Integrações com APIs e automação<br>
+  UI/UX e produtos digitais<br>
+  Educação tecnológica e robótica
+</p>
 
 ---
 
-## 📊 Estatísticas do GitHub
+<h2 align="center">📊 Estatísticas do GitHub</h2>
 
 <p align="center">
   <img
@@ -129,7 +141,7 @@ Também tenho experiência com ensino de tecnologia, incluindo aulas de programa
 
 ---
 
-## 🐍 Minhas contribuições
+<h2 align="center">🐍 Minhas contribuições</h2>
 
 <div align="center">
   <img
