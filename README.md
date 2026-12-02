@@ -50,7 +50,7 @@ Também tenho experiência com ensino de tecnologia, incluindo aulas de programa
 
 ### Desenvolvimento
 
-<p>
+<p align="center">
   <img alt="JavaScript" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
   &nbsp;
   <img alt="Python" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
@@ -66,7 +66,7 @@ Também tenho experiência com ensino de tecnologia, incluindo aulas de programa
 
 ### Backend, banco de dados e publicação
 
-<p>
+<p align="center">
   <img alt="Node.js" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
   &nbsp;
   <img alt="PostgreSQL" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
@@ -80,7 +80,7 @@ Também tenho experiência com ensino de tecnologia, incluindo aulas de programa
 
 ### Ferramentas
 
-<p>
+<p align="center">
   <img alt="Git" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
   &nbsp;
   <img alt="GitHub" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
